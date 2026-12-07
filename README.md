@@ -2,6 +2,8 @@
 
 A full-stack course dashboard and learning workspace built with React, TypeScript, Express, and MongoDB.
 
+- **Live API:** https://academia-server-3cfm.onrender.com
+
 ## Stack
 
 - **Frontend:** React 19, Vite, Tailwind CSS v4, React Router, Lucide Icons
